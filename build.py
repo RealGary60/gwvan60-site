@@ -644,7 +644,7 @@ def build_community(community, talks, upcoming=None):
     page("/community/", "Community", "GWVan60 in the community: speaking at Rolife's 9th anniversary, Reddit moderation, Florida Elks Children's Therapy Services, and lodge build events.", body, active="Community")
 
 
-def build_about(builds):
+def build_about(builds, counts):
     body = f"""
 <div class="wrap section narrow">
   {title_block("Hello", "About Gary")}
@@ -653,7 +653,7 @@ def build_about(builds):
     <div>
       <p class="lede">I'm Gary VanOpdorp, GWVan60 online. My first kit was a Rolife carousel. These days I'll try just about any kit once, especially if I find it secondhand for next to nothing.</p>
       <p>Once I get a kit on the bench, I start asking questions. Would those plywood edges look better in black? Why does Santa keep getting stuck in the cuckoo clock? And where am I going to put the dog? There's usually room for a dog.</p>
-      <p>I've built more than 90 wooden and mechanical kits, and over the years the hobby has grown from plain assembly into sanding, edge coloring, painting, rigging, custom signs, electrical add-ons and repairs. I film my builds at the bench and write up what I find, so other builders know what they're getting into. The {len(builds)} builds on this site are the ones I've published so far.</p>
+      <p>I've built {counts[0]} wooden and mechanical kits, {counts[1]} of them from the Robotime family, and over the years the hobby has grown from plain assembly into sanding, edge coloring, painting, rigging, custom signs, electrical add-ons and repairs. I film my builds at the bench and write up what I find, so other builders know what they're getting into. The {len(builds)} builds on this site are the ones I've published so far, including a few built by the love of my life.</p>
       <p>In September 2026 I was one of the speakers at Rolife's 9th anniversary celebration at American Dream Mall in New Jersey. <a class="link" href="/community/">Watch my talk</a>.</p>
       <p>Away from the bench, I work as a fractional and full-time consultant in data and business analytics.</p>
     </div>
@@ -705,6 +705,7 @@ def build_404():
 def main():
     data = json.loads((ROOT / "data" / "builds.json").read_text(encoding="utf-8"))
     # Held kits (data/held/held.json, never committed) join the site only on/after their publish_after date.
+    held_pending = []
     held_file = HELD / "held.json"
     if held_file.exists():
         for b in json.loads(held_file.read_text(encoding="utf-8"))["builds"]:
@@ -712,6 +713,7 @@ def main():
                 data["builds"].append(b)
                 print("  releasing held kit:", b["slug"])
             else:
+                held_pending.append(b)
                 print(f"  holding {b['slug']} until {b['publish_after']}")
     # newest first; kits with no date (reviewed but not posted yet) go after, in file order
     builds = sorted(data["builds"], key=lambda b: b["date"] or "", reverse=True)
@@ -720,6 +722,10 @@ def main():
     guides = data.get("guides", [])
     for b in builds:
         b["_guides"] = [g for g in guides if g.get("kit") == b["slug"]]
+    # Gary's own total: everything in his completed-builds tracker, held kits included.
+    # Builds credited to someone else have no build_no and are not counted.
+    mine = [b for b in builds + held_pending if b.get("build_no")]
+    counts = (len(mine), sum(1 for b in mine if b.get("robotime")))
     community = data["community"]
     upcoming = data.get("upcoming", [])
 
@@ -751,7 +757,7 @@ def main():
     build_reviews(builds); paths.append("/reviews/")
     build_meditation(); paths.append("/active-meditation/")
     build_community(community, talks, upcoming); paths.append("/community/")
-    build_about(builds); paths.append("/about/")
+    build_about(builds, counts); paths.append("/about/")
     build_404()
 
     (DIST / "CNAME").write_text(SITE_DOMAIN + "\n")

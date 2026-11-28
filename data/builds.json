@@ -35,7 +35,8 @@
       "review_type": "full",
       "image": "/img/builds/arkitec-shrek-miniscape.webp",
       "verdict": "My fifth Arkitec kit and the first I would warn people off. Poor fit, confusing instructions and a janky dragon, with the lighting the only feature that earns its keep.",
-      "build_no": 95
+      "build_no": 95,
+      "robotime": false
     },
     {
       "slug": "rolife-polaris-post-dg187",
@@ -57,7 +58,8 @@
       "review_type": "full",
       "image": "/img/builds/rolife-polaris-post-dg187.webp",
       "verdict": "An approachable holiday build with excellent fit and a terrific foundation for customization. Mine grew into a whole post office scene.",
-      "build_no": 94
+      "build_no": 94,
+      "robotime": true
     },
     {
       "slug": "robot-bunny-music-box-am481",
@@ -78,7 +80,8 @@
       "builder": "gary",
       "review_type": "full",
       "image": null,
-      "build_no": 90
+      "build_no": 90,
+      "robotime": true
     },
     {
       "slug": "steampunk-robot-dog-am480",
@@ -98,7 +101,8 @@
       "builder": "gary",
       "image": null,
       "build_no": 68,
-      "note": "A red, brass and sparkly grey finish. This one got me through my mother's hospital stress."
+      "note": "A red, brass and sparkly grey finish. This one got me through my mother's hospital stress.",
+      "robotime": true
     },
     {
       "slug": "music-park-night-light",
@@ -118,7 +122,8 @@
       "builder": "gary",
       "image": null,
       "build_no": 69,
-      "note": "A two-dollar-fifty kit that went together flawlessly, with a genuine Bluetooth speaker. It is my granddaughter's nightlight, and a surprise standout brand."
+      "note": "A two-dollar-fifty kit that went together flawlessly, with a genuine Bluetooth speaker. It is my granddaughter's nightlight, and a surprise standout brand.",
+      "robotime": false
     },
     {
       "slug": "ocean-fisher-mcd02",
@@ -138,7 +143,8 @@
       "builder": "gary",
       "image": null,
       "build_no": 58,
-      "note": "A nice desk toy, and my first Robotime community contest prize."
+      "note": "A nice desk toy, and my first Robotime community contest prize.",
+      "robotime": true
     },
     {
       "slug": "happyduke-toys-eam01",
@@ -159,7 +165,8 @@
       "builder": "gary",
       "review_type": "full",
       "image": null,
-      "build_no": 74
+      "build_no": 74,
+      "robotime": true
     },
     {
       "slug": "luminous-globe-st003d",
@@ -180,7 +187,8 @@
       "builder": "gary",
       "review_type": "full",
       "image": null,
-      "build_no": 89
+      "build_no": 89,
+      "robotime": true
     },
     {
       "slug": "a-frame-cabin-dg181",
@@ -218,7 +226,8 @@
       "builder": "gary",
       "review_type": "full",
       "image": null,
-      "build_no": 88
+      "build_no": 88,
+      "robotime": true
     },
     {
       "slug": "navitas-rover-ls504",
@@ -238,7 +247,8 @@
       "builder": "gary",
       "review_type": "full",
       "image": null,
-      "build_no": 87
+      "build_no": 87,
+      "robotime": true
     },
     {
       "slug": "chillbay-pizzeria-eam02",
@@ -259,7 +269,8 @@
       "builder": "gary",
       "review_type": "full",
       "image": null,
-      "build_no": 86
+      "build_no": 86,
+      "robotime": true
     },
     {
       "slug": "angels-christmas-pyramid-amb01",
@@ -280,7 +291,8 @@
       "builder": "gary",
       "review_type": "full",
       "image": null,
-      "build_no": 81
+      "build_no": 81,
+      "robotime": true
     },
     {
       "slug": "dream-gift-factory-eab01",
@@ -306,7 +318,8 @@
       "builder": "gary",
       "review_type": "full",
       "image": "/img/builds/dream-gift-factory-eab01.webp",
-      "build_no": 82
+      "build_no": 82,
+      "robotime": true
     },
     {
       "slug": "deep-sea-animals-turtle",
@@ -326,7 +339,8 @@
       "builder": "gary",
       "review_type": "full",
       "image": null,
-      "build_no": 80
+      "build_no": 80,
+      "robotime": false
     },
     {
       "slug": "christmas-cuckoo-clock-lcb01",
@@ -347,7 +361,8 @@
       "builder": "gary",
       "review_type": "full",
       "image": null,
-      "build_no": 83
+      "build_no": 83,
+      "robotime": true
     },
     {
       "slug": "magic-college",
@@ -385,7 +400,8 @@
       "builder": "gary",
       "review_type": "full",
       "image": null,
-      "build_no": 84
+      "build_no": 84,
+      "robotime": false
     },
     {
       "slug": "red-boats-th004",
@@ -426,7 +442,8 @@
       "review_type": "full",
       "full_minutes": 34,
       "verdict": "A fun 4.5/5 build with plenty of moving parts. The thin wood and tiny pieces make it trickier than the box suggests.",
-      "build_no": 91
+      "build_no": 91,
+      "robotime": true
     },
     {
       "slug": "rowood-pink-rose-tw041",
@@ -446,7 +463,8 @@
       "image": null,
       "builder": "gary",
       "review_type": "full",
-      "build_no": 92
+      "build_no": 92,
+      "robotime": true
     },
     {
       "slug": "robotime-helicopter-jp233",
@@ -466,7 +484,8 @@
       "image": "/img/builds/robotime-helicopter-jp233.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A shared build with a three-year-old and a six-year-old, and more challenging than the kit lets on."
+      "note": "A shared build with a three-year-old and a six-year-old, and more challenging than the kit lets on.",
+      "robotime": true
     },
     {
       "slug": "karinpia-pagoda",
@@ -485,7 +504,8 @@
       "image": "/img/builds/karinpia-pagoda.webp",
       "builder": "gary",
       "review_type": "full",
-      "build_no": 85
+      "build_no": 85,
+      "robotime": false
     },
     {
       "slug": "kpop-demon-hunters-4d-kit",
@@ -508,7 +528,8 @@
       "video_label": "Showcase · 28 sec",
       "builder": "gary",
       "review_type": "full",
-      "build_no": 79
+      "build_no": 79,
+      "robotime": false
     },
     {
       "slug": "rokr-santa-on-skis-mcd06",
@@ -529,7 +550,8 @@
       "image": "/img/builds/rokr-santa-on-skis-mcd06.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A compact gravity-swing Christmas build, auction ready."
+      "note": "A compact gravity-swing Christmas build, auction ready.",
+      "robotime": true
     },
     {
       "slug": "rokr-santa-on-sleigh-mcd05",
@@ -550,7 +572,8 @@
       "image": "/img/builds/rokr-santa-on-sleigh-mcd05.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A compact gravity-swing Christmas build, auction ready."
+      "note": "A compact gravity-swing Christmas build, auction ready.",
+      "robotime": true
     },
     {
       "slug": "moyustore-crayfish",
@@ -572,7 +595,8 @@
       "image": "/img/builds/moyustore-crayfish.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Finished once the defective part was replaced. A satisfying short metal build."
+      "note": "Finished once the defective part was replaced. A satisfying short metal build.",
+      "robotime": false
     },
     {
       "slug": "rokr-tractor-lk401",
@@ -592,7 +616,8 @@
       "image": "/img/builds/rokr-tractor-lk401.webp",
       "builder": "gary",
       "review_type": "full",
-      "build_no": 73
+      "build_no": 73,
+      "robotime": true
     },
     {
       "slug": "moyustore-steampunk-hexapus",
@@ -614,7 +639,8 @@
       "image": "/img/builds/moyustore-steampunk-hexapus.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "From the seven-piece Steampunk Deep Sea advent calendar. The box art calls it an octopus and it has six legs. A good build, and proof my fine motor control is improving."
+      "note": "From the seven-piece Steampunk Deep Sea advent calendar. The box art calls it an octopus and it has six legs. A good build, and proof my fine motor control is improving.",
+      "robotime": false
     },
     {
       "slug": "tonecheer-london-music-box",
@@ -634,7 +660,8 @@
       "image": "/img/builds/tonecheer-london-music-box.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Quick and satisfying, and it came with a built-in tiny Dalmatian."
+      "note": "Quick and satisfying, and it came with a built-in tiny Dalmatian.",
+      "robotime": false
     },
     {
       "slug": "rokr-dream-coffee-factory-eab02",
@@ -656,7 +683,8 @@
       "image": "/img/builds/rokr-dream-coffee-factory-eab02.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "My best build so far: six kinds of motion, music and lights. The gearbox jumped and jammed after my granddaughter handled it, and I repaired it back to working."
+      "note": "My best build so far: six kinds of motion, music and lights. The gearbox jumped and jammed after my granddaughter handled it, and I repaired it back to working.",
+      "robotime": true
     },
     {
       "slug": "temple-of-heaven",
@@ -676,7 +704,8 @@
       "image": "/img/builds/temple-of-heaven.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Repetitive but manageable. The scale-to-detail ratio disappointed me for display, and I binned it: no destination, and it took up space."
+      "note": "Repetitive but manageable. The scale-to-detail ratio disappointed me for display, and I binned it: no destination, and it took up space.",
+      "robotime": false
     },
     {
       "slug": "bookshelf-memories-tokyo-alley-book-nook",
@@ -697,7 +726,8 @@
       "image": "/img/builds/bookshelf-memories-tokyo-alley-book-nook.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A frustrating build with a realistic, dimensional result. Headed for my mother's shelf, for the Okinawa connection. I still owe this one a video review."
+      "note": "A frustrating build with a realistic, dimensional result. Headed for my mother's shelf, for the Okinawa connection. I still owe this one a video review.",
+      "robotime": false
     },
     {
       "slug": "rolife-japanese-diplomatic-ship-tg307",
@@ -717,7 +747,8 @@
       "image": "/img/builds/rolife-japanese-diplomatic-ship-tg307.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "My stress-relief pick after a rough week at work, and the kit that closes out the Robotime ship series."
+      "note": "My stress-relief pick after a rough week at work, and the kit that closes out the Robotime ship series.",
+      "robotime": true
     },
     {
       "slug": "revell-minas-tirith-book-nook",
@@ -737,7 +768,8 @@
       "image": "/img/builds/revell-minas-tirith-book-nook.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A half-price scratch-and-dent find, delivered to my mother's shelf. You pay a licensing premium over craftsmanship."
+      "note": "A half-price scratch-and-dent find, delivered to my mother's shelf. You pay a licensing premium over craftsmanship.",
+      "robotime": false
     },
     {
       "slug": "aslowsnail-car-player-s-book-nook",
@@ -759,7 +791,8 @@
       "image": "/img/builds/aslowsnail-car-player-s-book-nook.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A heavily customized Christmas gift for my son, with photos, charms and personal touches."
+      "note": "A heavily customized Christmas gift for my son, with photos, charms and personal touches.",
+      "robotime": false
     },
     {
       "slug": "yao-trading-vintage-bicycle",
@@ -779,7 +812,8 @@
       "image": "/img/builds/yao-trading-vintage-bicycle.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A nice easy build, on the office shelf."
+      "note": "A nice easy build, on the office shelf.",
+      "robotime": false
     },
     {
       "slug": "ugears-harry-potter-monster-book",
@@ -799,7 +833,8 @@
       "image": "/img/builds/ugears-harry-potter-monster-book.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Waxed with Renaissance wax and fully working. It lives in the guest room."
+      "note": "Waxed with Renaissance wax and fully working. It lives in the guest room.",
+      "robotime": false
     },
     {
       "slug": "rokr-m416-carbine-lqb02",
@@ -819,7 +854,8 @@
       "image": "/img/builds/rokr-m416-carbine-lqb02.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Flawlessly engineered. I enjoyed it even though it is not my lane, and it is displayed in the office."
+      "note": "Flawlessly engineered. I enjoyed it even though it is not my lane, and it is displayed in the office.",
+      "robotime": true
     },
     {
       "slug": "ugears-harry-potter-golden-snitch",
@@ -839,7 +875,8 @@
       "image": "/img/builds/ugears-harry-potter-golden-snitch.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Overengineered, and the eBay wood turned out to be the problem. Repainted gold, and display only."
+      "note": "Overengineered, and the eBay wood turned out to be the problem. Repainted gold, and display only.",
+      "robotime": false
     },
     {
       "slug": "rokr-hammerhead-shark-mi07",
@@ -859,7 +896,8 @@
       "image": "/img/builds/rokr-hammerhead-shark-mi07.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Perfect fit, great result."
+      "note": "Perfect fit, great result.",
+      "robotime": true
     },
     {
       "slug": "metal-spider",
@@ -880,7 +918,8 @@
       "image": "/img/builds/metal-spider.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "I ordered an ant and got a spider. A satisfying steampunk side build anyway."
+      "note": "I ordered an ant and got a spider. A satisfying steampunk side build anyway.",
+      "robotime": false
     },
     {
       "slug": "cuteroom-mommy-s-quiet-space",
@@ -901,7 +940,8 @@
       "image": "/img/builds/cuteroom-mommy-s-quiet-space.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Beautiful, and mostly scratch built. The happiest build of that weekend."
+      "note": "Beautiful, and mostly scratch built. The happiest build of that weekend.",
+      "robotime": false
     },
     {
       "slug": "rokr-manta-ray-mi06",
@@ -921,7 +961,8 @@
       "image": "/img/builds/rokr-manta-ray-mi06.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Easy, satisfying, and a very cool result."
+      "note": "Easy, satisfying, and a very cool result.",
+      "robotime": true
     },
     {
       "slug": "cutebee-papa-s-antiques",
@@ -942,7 +983,8 @@
       "image": "/img/builds/cutebee-papa-s-antiques.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Extremely satisfying, and personalized for the grandkids. The dog is in there too. CUTEBEE redeemed itself."
+      "note": "Extremely satisfying, and personalized for the grandkids. The dog is in there too. CUTEBEE redeemed itself.",
+      "robotime": false
     },
     {
       "slug": "rolife-carriage-tg506",
@@ -962,7 +1004,8 @@
       "image": "/img/builds/rolife-carriage-tg506.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Dry wood made it harder than normal, but it came out nice."
+      "note": "Dry wood made it harder than normal, but it came out nice.",
+      "robotime": true
     },
     {
       "slug": "arkitec-stadium",
@@ -982,7 +1025,8 @@
       "image": "/img/builds/arkitec-stadium.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A one-night build, reliable and fun."
+      "note": "A one-night build, reliable and fun.",
+      "robotime": false
     },
     {
       "slug": "rokr-seahorse-mcb02",
@@ -1002,7 +1046,8 @@
       "image": "/img/builds/rokr-seahorse-mcb02.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A major nautical centerpiece. The rigging was brutal, but it is finished."
+      "note": "A major nautical centerpiece. The rigging was brutal, but it is finished.",
+      "robotime": true
     },
     {
       "slug": "metal-steampunk-snail",
@@ -1023,7 +1068,8 @@
       "image": "/img/builds/metal-steampunk-snail.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A quick, enjoyable nuts-and-bolts build."
+      "note": "A quick, enjoyable nuts-and-bolts build.",
+      "robotime": false
     },
     {
       "slug": "ugears-disney-trolley",
@@ -1043,7 +1089,8 @@
       "image": "/img/builds/ugears-disney-trolley.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Fiddly. It went in the mail to England."
+      "note": "Fiddly. It went in the mail to England.",
+      "robotime": false
     },
     {
       "slug": "cutebee-fairy-town",
@@ -1063,7 +1110,8 @@
       "image": "/img/builds/cutebee-fairy-town.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Disappointing enough that I emailed customer service."
+      "note": "Disappointing enough that I emailed customer service.",
+      "robotime": false
     },
     {
       "slug": "tonecheer-beauty-and-the-beast-book-nook",
@@ -1085,7 +1133,8 @@
       "image": "/img/builds/tonecheer-beauty-and-the-beast-book-nook.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Dependable, and heavily customized. A Christmas gift for my daughter-in-law."
+      "note": "Dependable, and heavily customized. A Christmas gift for my daughter-in-law.",
+      "robotime": false
     },
     {
       "slug": "rokr-scout-beetle-m102",
@@ -1105,7 +1154,8 @@
       "image": "/img/builds/rokr-scout-beetle-m102.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A nice plastic and metal screw build."
+      "note": "A nice plastic and metal screw build.",
+      "robotime": true
     },
     {
       "slug": "human-powered-rickshaw",
@@ -1125,7 +1175,8 @@
       "image": "/img/builds/human-powered-rickshaw.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Absolute junk, but I finished it."
+      "note": "Absolute junk, but I finished it.",
+      "robotime": false
     },
     {
       "slug": "cuteroom-candy-shop",
@@ -1146,7 +1197,8 @@
       "image": "/img/builds/cuteroom-candy-shop.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A big success once I customized it."
+      "note": "A big success once I customized it.",
+      "robotime": false
     },
     {
       "slug": "classic-car-dashboard",
@@ -1166,7 +1218,8 @@
       "image": "/img/builds/classic-car-dashboard.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "An excellent quick build for six dollars."
+      "note": "An excellent quick build for six dollars.",
+      "robotime": false
     },
     {
       "slug": "cuteroom-sakura-noodles",
@@ -1186,7 +1239,8 @@
       "image": "/img/builds/cuteroom-sakura-noodles.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Paper-heavy, and not really my medium."
+      "note": "Paper-heavy, and not really my medium.",
+      "robotime": false
     },
     {
       "slug": "rolife-music-dreamer-am46",
@@ -1207,7 +1261,8 @@
       "image": "/img/builds/rolife-music-dreamer-am46.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A Christmas gift for my daughter."
+      "note": "A Christmas gift for my daughter.",
+      "robotime": true
     },
     {
       "slug": "arkitec-los-angeles",
@@ -1228,7 +1283,8 @@
       "image": "/img/builds/arkitec-los-angeles.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Fussier than the others, but good."
+      "note": "Fussier than the others, but good.",
+      "robotime": false
     },
     {
       "slug": "tiny-dragonfly-metal-model",
@@ -1249,7 +1305,8 @@
       "image": null,
       "builder": "gary",
       "review_type": null,
-      "note": "A quick steampunk piece."
+      "note": "A quick steampunk piece.",
+      "robotime": false
     },
     {
       "slug": "rolife-romantic-venice-book-nook-tgb08",
@@ -1270,7 +1327,8 @@
       "image": "/img/builds/rolife-romantic-venice-book-nook-tgb08.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A good name-brand book nook, and the next target for the dog signature."
+      "note": "A good name-brand book nook, and the next target for the dog signature.",
+      "robotime": true
     },
     {
       "slug": "toyqi-tardis-book-nook",
@@ -1292,7 +1350,8 @@
       "image": "/img/builds/toyqi-tardis-book-nook.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Fiddly, but it customized well. I repaired the touch switch, added gears and a K-9 blueprint, and it went to my mother's room."
+      "note": "Fiddly, but it customized well. I repaired the touch switch, added gears and a K-9 blueprint, and it went to my mother's room.",
+      "robotime": false
     },
     {
       "slug": "arkitec-new-york",
@@ -1313,7 +1372,8 @@
       "image": "/img/builds/arkitec-new-york.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Quick and easy."
+      "note": "Quick and easy.",
+      "robotime": false
     },
     {
       "slug": "rolife-fishing-ship-tg308",
@@ -1333,7 +1393,8 @@
       "image": "/img/builds/rolife-fishing-ship-tg308.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Better than the TG306. Refurbished and packed for the New Jersey event."
+      "note": "Better than the TG306. Refurbished and packed for the New Jersey event.",
+      "robotime": true
     },
     {
       "slug": "wooden-city-roadster",
@@ -1353,7 +1414,8 @@
       "image": "/img/builds/wooden-city-roadster.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A good build. The tires were annoying."
+      "note": "A good build. The tires were annoying.",
+      "robotime": false
     },
     {
       "slug": "rolife-cruise-ship-tg306",
@@ -1373,7 +1435,8 @@
       "image": "/img/builds/rolife-cruise-ship-tg306.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Fragile, but a good result."
+      "note": "Fragile, but a good result.",
+      "robotime": true
     },
     {
       "slug": "arkitec-tokyo-ak8005",
@@ -1393,7 +1456,8 @@
       "builder": "gary",
       "review_type": "full",
       "image": "/img/builds/arkitec-tokyo-ak8005.webp",
-      "build_no": 31
+      "build_no": 31,
+      "robotime": false
     },
     {
       "slug": "moyu-golden-bee-metal-model",
@@ -1414,7 +1478,8 @@
       "image": "/img/builds/moyu-golden-bee-metal-model.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Tiny parts, great result."
+      "note": "Tiny parts, great result.",
+      "robotime": false
     },
     {
       "slug": "rokr-swing-ride",
@@ -1435,7 +1500,8 @@
       "image": "/img/builds/rokr-swing-ride.webp",
       "builder": "gary",
       "review_type": "archive",
-      "build_no": 29
+      "build_no": 29,
+      "robotime": true
     },
     {
       "slug": "rolife-sailing-ship-tg305",
@@ -1457,7 +1523,8 @@
       "aliases": [
         "rokr-sailing-ship-tg305"
       ],
-      "build_no": 28
+      "build_no": 28,
+      "robotime": true
     },
     {
       "slug": "mystery-museum-book-nook",
@@ -1478,7 +1545,8 @@
       "image": null,
       "builder": "gary",
       "review_type": null,
-      "note": "A wiring nightmare that survived. I have repaired the lights twice since, and the dog is in there now."
+      "note": "A wiring nightmare that survived. I have repaired the lights twice since, and the dog is in there now.",
+      "robotime": false
     },
     {
       "slug": "rokr-airplane-control-tower-amk41",
@@ -1498,7 +1566,8 @@
       "image": null,
       "builder": "gary",
       "review_type": null,
-      "note": "Tough, but satisfying."
+      "note": "Tough, but satisfying.",
+      "robotime": true
     },
     {
       "slug": "wooden-city-monster-truck-4",
@@ -1518,7 +1587,8 @@
       "image": "/img/builds/wooden-city-monster-truck-4.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Solid, and no glue needed."
+      "note": "Solid, and no glue needed.",
+      "robotime": false
     },
     {
       "slug": "rokr-monocular-telescope-st004",
@@ -1537,7 +1607,8 @@
       "image": "/img/builds/rokr-monocular-telescope-st004.webp",
       "builder": "gary",
       "review_type": "archive",
-      "build_no": 24
+      "build_no": 24,
+      "robotime": true
     },
     {
       "slug": "music-park-leaning-tower-of-pisa",
@@ -1557,7 +1628,8 @@
       "image": "/img/builds/music-park-leaning-tower-of-pisa.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Quick and painless, and later useful as a finish test piece. I binned it in the end: it had no destination and it was taking up space."
+      "note": "Quick and painless, and later useful as a finish test piece. I binned it in the end: it had no destination and it was taking up space.",
+      "robotime": false
     },
     {
       "slug": "gramophone",
@@ -1577,7 +1649,8 @@
       "image": "/img/builds/gramophone.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A quick filler."
+      "note": "A quick filler.",
+      "robotime": false
     },
     {
       "slug": "rokr-orpheus-diy-music-box-am601",
@@ -1598,7 +1671,8 @@
       "image": "/img/builds/rokr-orpheus-diy-music-box-am601.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "The paint came out great."
+      "note": "The paint came out great.",
+      "robotime": true
     },
     {
       "slug": "rokr-v8-grand-prix-car-mc401",
@@ -1619,7 +1693,8 @@
       "image": "/img/builds/rokr-v8-grand-prix-car-mc401.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A strong build."
+      "note": "A strong build.",
+      "robotime": true
     },
     {
       "slug": "rokr-army-jeep-mc701",
@@ -1639,7 +1714,8 @@
       "image": "/img/builds/rokr-army-jeep-mc701.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A strong little build. It sits on the living room shelf."
+      "note": "A strong little build. It sits on the living room shelf.",
+      "robotime": true
     },
     {
       "slug": "vw-bus",
@@ -1659,7 +1735,8 @@
       "image": "/img/builds/vw-bus.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A memory piece for a friend I lost."
+      "note": "A memory piece for a friend I lost.",
+      "robotime": false
     },
     {
       "slug": "rolife-vintage-car-tg504",
@@ -1680,7 +1757,8 @@
       "image": "/img/builds/rolife-vintage-car-tg504.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Rough fit, and paint helped. Packed for the New Jersey event."
+      "note": "Rough fit, and paint helped. Packed for the New Jersey event.",
+      "robotime": true
     },
     {
       "slug": "plane",
@@ -1701,7 +1779,8 @@
       "image": "/img/builds/plane.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Painting saved it."
+      "note": "Painting saved it.",
+      "robotime": false
     },
     {
       "slug": "wood-trick-plane",
@@ -1721,7 +1800,8 @@
       "image": "/img/builds/wood-trick-plane.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Frustrating, but it finished well."
+      "note": "Frustrating, but it finished well.",
+      "robotime": false
     },
     {
       "slug": "ugears-hagrid-s-flying-motorbike",
@@ -1741,7 +1821,8 @@
       "image": "/img/builds/ugears-hagrid-s-flying-motorbike.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A nice little build."
+      "note": "A nice little build.",
+      "robotime": false
     },
     {
       "slug": "rolife-eiffel-tower-plus-tgc02",
@@ -1761,7 +1842,8 @@
       "image": "/img/builds/rolife-eiffel-tower-plus-tgc02.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Very enjoyable."
+      "note": "Very enjoyable.",
+      "robotime": true
     },
     {
       "slug": "rolife-london-tour-bus-tgm02",
@@ -1781,7 +1863,8 @@
       "image": "/img/builds/rolife-london-tour-bus-tgm02.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "My original completed build. My brother dropped it, so it is being repurposed as donor material for a Harry Potter Night Bus conversion."
+      "note": "My original completed build. My brother dropped it, so it is being repurposed as donor material for a Harry Potter Night Bus conversion.",
+      "robotime": true
     },
     {
       "slug": "rolife-airship-tg407",
@@ -1802,7 +1885,8 @@
       "image": "/img/builds/rolife-airship-tg407.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A good build. Flagged for repair and a steampunk gear upgrade."
+      "note": "A good build. Flagged for repair and a steampunk gear upgrade.",
+      "robotime": true
     },
     {
       "slug": "airship",
@@ -1822,7 +1906,8 @@
       "image": "/img/builds/airship.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A brittle-wood survival build."
+      "note": "A brittle-wood survival build.",
+      "robotime": false
     },
     {
       "slug": "arc-de-triomphe",
@@ -1842,7 +1927,8 @@
       "image": "/img/builds/arc-de-triomphe.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Quick, but it had fit issues."
+      "note": "Quick, but it had fit issues.",
+      "robotime": false
     },
     {
       "slug": "rowood-paris-cathedral-tg51",
@@ -1862,7 +1948,8 @@
       "image": "/img/builds/rowood-paris-cathedral-tg51.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "Enjoyable, and quick."
+      "note": "Enjoyable, and quick.",
+      "robotime": true
     },
     {
       "slug": "tonecheer-paris-music-box",
@@ -1882,7 +1969,8 @@
       "image": "/img/builds/tonecheer-paris-music-box.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A standout build."
+      "note": "A standout build.",
+      "robotime": false
     },
     {
       "slug": "rokr-prime-steam-express-mc501",
@@ -1902,7 +1990,8 @@
       "image": null,
       "builder": "gary",
       "review_type": null,
-      "note": "Detailed and satisfying."
+      "note": "Detailed and satisfying.",
+      "robotime": true
     },
     {
       "slug": "small-ferris-wheel",
@@ -1923,7 +2012,8 @@
       "image": "/img/builds/small-ferris-wheel.webp",
       "builder": "gary",
       "review_type": null,
-      "note": "A simple painted kiddie ride."
+      "note": "A simple painted kiddie ride.",
+      "robotime": false
     },
     {
       "slug": "rokr-ferris-wheel-tgn01",
@@ -1944,7 +2034,8 @@
       "image": null,
       "builder": "gary",
       "review_type": "archive",
-      "build_no": 4
+      "build_no": 4,
+      "robotime": true
     },
     {
       "slug": "rokr-big-ben-tg507",
@@ -1964,7 +2055,8 @@
       "image": "/img/builds/rokr-big-ben-tg507.webp",
       "builder": "gary",
       "review_type": "archive",
-      "build_no": 3
+      "build_no": 3,
+      "robotime": true
     },
     {
       "slug": "rokr-tower-bridge-tg412",
@@ -1984,7 +2076,8 @@
       "image": "/img/builds/rokr-tower-bridge-tg412.webp",
       "builder": "gary",
       "review_type": "archive",
-      "build_no": 2
+      "build_no": 2,
+      "robotime": true
     },
     {
       "slug": "rolife-classic-carousel-amc01",
@@ -2005,7 +2098,8 @@
       "image": "/img/builds/rolife-classic-carousel-amc01.webp",
       "builder": "gary",
       "review_type": "archive",
-      "build_no": 1
+      "build_no": 1,
+      "robotime": true
     }
   ],
   "talks": [
