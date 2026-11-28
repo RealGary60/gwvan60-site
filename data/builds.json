@@ -106,8 +106,8 @@
     },
     {
       "slug": "music-park-night-light",
-      "brand": null,
-      "kit": "Music Park Night Light",
+      "brand": "Music Park",
+      "kit": "Night Light",
       "model": null,
       "date": "2026-11-04",
       "tags": [
@@ -1892,8 +1892,8 @@
       "robotime": true
     },
     {
-      "slug": "airship",
-      "brand": null,
+      "slug": "music-park-airship",
+      "brand": "Music Park",
       "kit": "Airship",
       "model": null,
       "date": null,
@@ -1906,11 +1906,14 @@
       "tiktok": null,
       "instagram": null,
       "reddit": null,
-      "image": "/img/builds/airship.webp",
+      "image": "/img/builds/music-park-airship.webp",
       "builder": "gary",
       "review_type": null,
       "note": "A brittle-wood survival build.",
-      "robotime": false
+      "robotime": false,
+      "aliases": [
+        "airship"
+      ]
     },
     {
       "slug": "arc-de-triomphe",
@@ -1997,8 +2000,8 @@
       "robotime": true
     },
     {
-      "slug": "small-ferris-wheel",
-      "brand": null,
+      "slug": "music-park-small-ferris-wheel",
+      "brand": "Music Park",
       "kit": "Small Ferris Wheel",
       "model": null,
       "date": null,
@@ -2012,11 +2015,14 @@
       "tiktok": null,
       "instagram": null,
       "reddit": null,
-      "image": "/img/builds/small-ferris-wheel.webp",
+      "image": "/img/builds/music-park-small-ferris-wheel.webp",
       "builder": "gary",
       "review_type": null,
       "note": "A simple painted kiddie ride.",
-      "robotime": false
+      "robotime": false,
+      "aliases": [
+        "small-ferris-wheel"
+      ]
     },
     {
       "slug": "rokr-ferris-wheel-tgn01",
