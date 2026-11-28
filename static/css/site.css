@@ -110,6 +110,9 @@ p { margin: 0 0 1em; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 0 0 28px; }
 .chip { background: transparent; color: var(--text); border: 1px solid var(--gold-soft); border-radius: 999px; padding: 6px 14px; font: 600 .92rem var(--sans); cursor: pointer; }
 .chip[aria-pressed="true"] { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+.chips-rest { margin-top: -20px; gap: 6px; }
+.chips-rest .chip { font-size: .82rem; padding: 4px 11px; color: var(--muted); border-color: rgba(201,162,77,.3); }
+.chips-rest .chip[aria-pressed="true"] { background: var(--gold); color: var(--ink); border-color: var(--gold); }
 
 /* wood band (end-card frame) */
 .band { padding: 56px 0; }

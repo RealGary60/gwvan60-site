@@ -351,10 +351,28 @@ def build_home(builds, community, upcoming=None):
     page("/", None, "Gary VanOpdorp (GWVan60) builds wooden 3D puzzles and miniature models, films them, and writes honest reviews of what worked and what broke.", body)
 
 
+def chip(x, pressed=False):
+    return (f'<button class="chip" aria-pressed="{str(pressed).lower()}" '
+            f'data-filter="{e(x)}">{e(x if x != "*" else "All")}</button>')
+
+
+# brands Gary wants beside the Robotime family at the top of the Builds page
+PREFERRED_EXTRA = ["MoyuStore"]
+
+
 def build_index(builds):
-    brands = sorted({b["brand"] or "Other" for b in builds})
-    chips = '<button class="chip" aria-pressed="true" data-filter="*">All</button>' + "".join(
-        f'<button class="chip" aria-pressed="false" data-filter="{e(x)}">{e(x)}</button>' for x in brands)
+    counts = {}
+    for b in builds:
+        counts[b["brand"] or "Other"] = counts.get(b["brand"] or "Other", 0) + 1
+    # the Robotime family comes from the tracker's own flag, biggest first
+    family = sorted({b["brand"] for b in builds if b.get("robotime") and b["brand"]},
+                    key=lambda x: (-counts[x], x))
+    top = family + [x for x in PREFERRED_EXTRA if x in counts]
+    rest = sorted(x for x in counts if x not in top)
+    chips = (f'<div class="chips" role="group" aria-label="Filter by brand">'
+             f'{chip("*", True)}{"".join(chip(x) for x in top)}</div>'
+             f'<div class="chips chips-rest" role="group" aria-label="Filter by other brands">'
+             f'{"".join(chip(x) for x in rest)}</div>')
     body = f"""
 <div class="wrap section">
   {title_block("The workbench", "Builds", f"{len(builds)} kits and counting")}
@@ -363,7 +381,7 @@ def build_index(builds):
       <span class="vh">Search builds by kit name or model number</span>
       <input id="build-search" type="search" placeholder="Search by kit name or model number" autocomplete="off">
     </label>
-    <div class="chips" role="group" aria-label="Filter by brand">{chips}</div>
+    {chips}
     <p class="no-hits" hidden>No builds match that. Try another name or model number.</p>
   </div>
   <div class="grid" id="build-grid">{"".join(card(b) for b in builds)}</div>

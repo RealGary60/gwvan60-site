@@ -1460,8 +1460,8 @@
       "robotime": false
     },
     {
-      "slug": "moyu-golden-bee-metal-model",
-      "brand": "Moyu",
+      "slug": "moyustore-golden-bee-metal-model",
+      "brand": "MoyuStore",
       "kit": "Golden Bee Metal Model",
       "model": null,
       "date": null,
@@ -1475,11 +1475,14 @@
       "tiktok": null,
       "instagram": null,
       "reddit": null,
-      "image": "/img/builds/moyu-golden-bee-metal-model.webp",
+      "image": "/img/builds/moyustore-golden-bee-metal-model.webp",
       "builder": "gary",
       "review_type": null,
       "note": "Tiny parts, great result.",
-      "robotime": false
+      "robotime": false,
+      "aliases": [
+        "moyu-golden-bee-metal-model"
+      ]
     },
     {
       "slug": "rokr-swing-ride",
