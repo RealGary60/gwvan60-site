@@ -399,6 +399,8 @@ def build_kit(b, builds):
     else:
         main_player, layout = placeholder(b, cls="photo"), ""
     rv = b.get("_review")
+    # one line of build-log context, for kits with no full review of their own
+    note = f'<p class="kit-note">{md_inline(b["note"])}</p>' if b.get("note") and not rv else ""
     facts = [("Brand", b["brand"]), ("Model", b["model"]), ("Posted", fmt_date(b["date"]) if b["date"] else None),
              ("Video", video_label(b)),
              ("Rating", f'{num(rv["overall"])}/5' if rv and rv["overall"] is not None else None), ("", builder_line(b))]
@@ -422,7 +424,8 @@ def build_kit(b, builds):
                if yt_url else "")
     jump = '<p class="ctas"><a class="btn" href="#review">Read my review</a></p>' if rv else ""
     if not rv and b["reddit"]:
-        jump = f'<p class="ctas"><a class="btn" href="{e(b["reddit"])}" rel="noopener">Read the review on Reddit</a></p>'
+        rlabel = "See the post on Reddit" if b.get("note") else "Read the review on Reddit"
+        jump = f'<p class="ctas"><a class="btn" href="{e(b["reddit"])}" rel="noopener">{rlabel}</a></p>'
     review_html = render_review(b, rv) if rv else ""
     guides_html = "".join(
         f'<aside class="guide-link"><p class="kicker">Troubleshooting</p><h2>{e(g["title"])}</h2>'
@@ -433,6 +436,7 @@ def build_kit(b, builds):
 <div class="wrap section">
   <p class="crumbs"><a href="/builds/">Builds</a> / {e(b["kit"])}</p>
   {title_block(b["brand"] or "Build", b["kit"], sub if b["model"] else None)}
+  {note}
   <div class="kit-row{layout}">
     <div class="players">{main_player}{yt_line}</div>
     <aside class="kit-info">
@@ -451,8 +455,14 @@ def build_kit(b, builds):
         desc = f"{name}: my review, rated {num(rv['overall'])}/5, with notes on challenge, fit, materials, instructions and value. By GWVan60."
     elif rv:
         desc = f"{name}: my build story and review. By GWVan60."
-    else:
+    elif b.get("note"):
+        desc = f"{name}. {b['note']}"
+        if len(desc) > 158:
+            desc = desc[:desc.rfind(" ", 0, 155)].rstrip(" ,;:") + "..."
+    elif b["short"] or b["full"] or b.get("local_video"):
         desc = f"{name}: build video{' and review' if b['reddit'] else ''} by GWVan60."
+    else:
+        desc = f"{name}: a kit from the GWVan60 workbench."
     page(f"/builds/{b['slug']}/", name, desc, body, og_image=cover(b), active="Builds")
 
 
@@ -643,7 +653,7 @@ def build_about(builds):
     <div>
       <p class="lede">I'm Gary VanOpdorp, GWVan60 online. My first kit was a Rolife carousel. These days I'll try just about any kit once, especially if I find it secondhand for next to nothing.</p>
       <p>Once I get a kit on the bench, I start asking questions. Would those plywood edges look better in black? Why does Santa keep getting stuck in the cuckoo clock? And where am I going to put the dog? There's usually room for a dog.</p>
-      <p>I've built more than 70 wooden and mechanical kits, and over the years the hobby has grown from plain assembly into sanding, edge coloring, painting, rigging, custom signs, electrical add-ons and repairs. I film my builds at the bench and write up what I find, so other builders know what they're getting into. The {len(builds)} builds on this site are the ones I've published so far.</p>
+      <p>I've built more than 90 wooden and mechanical kits, and over the years the hobby has grown from plain assembly into sanding, edge coloring, painting, rigging, custom signs, electrical add-ons and repairs. I film my builds at the bench and write up what I find, so other builders know what they're getting into. The {len(builds)} builds on this site are the ones I've published so far.</p>
       <p>In September 2026 I was one of the speakers at Rolife's 9th anniversary celebration at American Dream Mall in New Jersey. <a class="link" href="/community/">Watch my talk</a>.</p>
       <p>Away from the bench, I work as a fractional and full-time consultant in data and business analytics.</p>
     </div>
