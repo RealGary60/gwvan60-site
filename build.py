@@ -729,6 +729,12 @@ def main():
         for b in json.loads(held_file.read_text(encoding="utf-8"))["builds"]:
             if date.today().isoformat() >= b["publish_after"]:
                 data["builds"].append(b)
+                # a held kit's photo waits in data/held/ as well, so it is not in the public repo early
+                photo = HELD / f"{b['slug']}.webp"
+                if photo.exists():
+                    (STATIC / "img" / "builds").mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(photo, STATIC / "img" / "builds" / photo.name)
+                    print("  restored held photo:", photo.name)
                 print("  releasing held kit:", b["slug"])
             else:
                 held_pending.append(b)
