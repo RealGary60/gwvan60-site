@@ -1498,11 +1498,15 @@
       "tiktok": null,
       "instagram": null,
       "reddit": null,
-      "image": null,
+      "image": "/img/builds/rokr-airplane-control-tower-amk41.webp",
       "builder": "gary",
       "review_type": null,
       "note": "Tough, but satisfying.",
-      "robotime": true
+      "robotime": true,
+      "local_video": "/video/rokr-airplane-control-tower-amk41.mp4",
+      "local_vertical": true,
+      "full_title": "The planes circling",
+      "video_label": "Showcase · 47 sec"
     },
     {
       "slug": "wooden-city-monster-truck-4",
@@ -1972,11 +1976,15 @@
       "tiktok": null,
       "instagram": null,
       "reddit": null,
-      "image": null,
+      "image": "/img/builds/rokr-ferris-wheel-tgn01.webp",
       "builder": "gary",
       "review_type": "archive",
       "build_no": 4,
-      "robotime": true
+      "robotime": true,
+      "local_video": "/video/rokr-ferris-wheel-tgn01.mp4",
+      "local_vertical": true,
+      "full_title": "The wheel turning",
+      "video_label": "Showcase · 32 sec"
     },
     {
       "slug": "rokr-big-ben-tg507",
