@@ -106,6 +106,15 @@ def load_review(slug):
     return parse_md(p)
 
 
+def load_story(slug):
+    """data/stories/<slug>.md: the kit's own story, in Gary's words, shown instead of a review."""
+    p = ROOT / "data" / "stories" / f"{slug}.md"
+    if not p.exists():
+        return None
+    text = re.sub(r"<!--.*?-->", "", p.read_text(encoding="utf-8"), flags=re.S).strip()
+    return [x.strip() for x in re.split(r"\n\s*\n", text) if x.strip()]
+
+
 def parse_md(p):
     text = re.sub(r"<!--.*?-->", "", p.read_text(encoding="utf-8"), flags=re.S).strip()
     intro, sections = [], []
@@ -417,8 +426,9 @@ def build_kit(b, builds):
     else:
         main_player, layout = placeholder(b, cls="photo"), ""
     rv = b.get("_review")
-    # one line of build-log context, for kits with no full review of their own
-    note = f'<p class="kit-note">{md_inline(b["note"])}</p>' if b.get("note") and not rv else ""
+    st = b.get("_story")
+    # one line of build-log context, for kits with no full review or story of their own
+    note = f'<p class="kit-note">{md_inline(b["note"])}</p>' if b.get("note") and not rv and not st else ""
     facts = [("Brand", b["brand"]), ("Model", b["model"]), ("Posted", fmt_date(b["date"]) if b["date"] else None),
              ("Video", video_label(b)),
              ("Rating", f'{num(rv["overall"])}/5' if rv and rv["overall"] is not None else None), ("", builder_line(b))]
@@ -441,10 +451,17 @@ def build_kit(b, builds):
     yt_line = (f'<p class="watch-yt"><a class="link" href="{yt_url}" rel="noopener">Watch on YouTube &rarr;</a></p>'
                if yt_url else "")
     jump = '<p class="ctas"><a class="btn" href="#review">Read my review</a></p>' if rv else ""
+    if not rv and st:
+        jump = '<p class="ctas"><a class="btn" href="#story">Read the story</a></p>' 
     if not rv and b["reddit"]:
         rlabel = "See the post on Reddit" if b.get("note") else "Read the review on Reddit"
         jump = f'<p class="ctas"><a class="btn" href="{e(b["reddit"])}" rel="noopener">{rlabel}</a></p>'
     review_html = render_review(b, rv) if rv else ""
+    story_html = ""
+    if st:
+        paras = "".join(f"<p>{md_inline(x)}</p>" for x in st)
+        story_html = (f'<section class="section story" id="story"><div class="story-inner">'
+                      f'<p class="kicker">The story</p><h2>How it started</h2>{paras}</div></section>')
     guides_html = "".join(
         f'<aside class="guide-link"><p class="kicker">Troubleshooting</p><h2>{e(g["title"])}</h2>'
         f'<p>{e(g["blurb"])}</p><p class="ctas"><a class="btn" href="/guides/{g["slug"]}/">Read the guide</a></p></aside>'
@@ -464,6 +481,7 @@ def build_kit(b, builds):
     </aside>
   </div>
   {review_html}
+  {story_html}
   {guides_html}
   {full_section}
   <section class="section"><div class="section-head"><h2>More builds</h2><a href="/builds/">All builds &rarr;</a></div>
@@ -743,6 +761,7 @@ def main():
     builds = sorted(data["builds"], key=lambda b: b["date"] or "", reverse=True)
     for b in builds:
         b["_review"] = load_review(b["slug"])
+        b["_story"] = load_story(b["slug"])
     guides = data.get("guides", [])
     for b in builds:
         b["_guides"] = [g for g in guides if g.get("kit") == b["slug"]]

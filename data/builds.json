@@ -2038,9 +2038,13 @@
       "reddit": null,
       "image": "/img/builds/rolife-classic-carousel-amc01.webp",
       "builder": "gary",
-      "review_type": "archive",
+      "review_type": null,
       "build_no": 1,
-      "robotime": true
+      "robotime": true,
+      "local_video": "/video/rolife-classic-carousel-amc01.mp4",
+      "local_vertical": true,
+      "full_title": "The carousel turning",
+      "video_label": "Showcase · 38 sec"
     }
   ],
   "talks": [
