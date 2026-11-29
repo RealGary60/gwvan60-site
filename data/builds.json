@@ -1488,25 +1488,21 @@
       "brand": "ROKR",
       "kit": "Airplane Control Tower",
       "model": "AMK41",
-      "date": null,
+      "date": "2026-11-29",
       "build_no": 26,
       "tags": [
         "lights"
       ],
-      "short": null,
+      "short": "GWcgcztfJJU",
       "full": null,
-      "tiktok": null,
-      "instagram": null,
+      "tiktok": "7713597492788514061",
+      "instagram": "DgU6m0NgLWJ",
       "reddit": null,
       "image": "/img/builds/rokr-airplane-control-tower-amk41.webp",
       "builder": "gary",
       "review_type": null,
       "note": "Tough, but satisfying.",
-      "robotime": true,
-      "local_video": "/video/rokr-airplane-control-tower-amk41.mp4",
-      "local_vertical": true,
-      "full_title": "The planes circling",
-      "video_label": "Showcase · 47 sec"
+      "robotime": true
     },
     {
       "slug": "wooden-city-monster-truck-4",
@@ -1965,26 +1961,22 @@
       "brand": "ROKR",
       "kit": "Ferris Wheel",
       "model": "TGN01",
-      "date": null,
+      "date": "2026-11-29",
       "tags": [
         "carnival",
         "music box",
         "lights"
       ],
-      "short": null,
+      "short": "LhE3iJEeC3Y",
       "full": null,
-      "tiktok": null,
-      "instagram": null,
+      "tiktok": "7713596539259735310",
+      "instagram": "DgU6Rr5glQN",
       "reddit": null,
       "image": "/img/builds/rokr-ferris-wheel-tgn01.webp",
       "builder": "gary",
       "review_type": "archive",
       "build_no": 4,
-      "robotime": true,
-      "local_video": "/video/rokr-ferris-wheel-tgn01.mp4",
-      "local_vertical": true,
-      "full_title": "The wheel turning",
-      "video_label": "Showcase · 32 sec"
+      "robotime": true
     },
     {
       "slug": "rokr-big-ben-tg507",
