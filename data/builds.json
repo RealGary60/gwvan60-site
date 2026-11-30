@@ -2044,7 +2044,8 @@
       "local_video": "/video/rolife-classic-carousel-amc01.mp4",
       "local_vertical": true,
       "full_title": "The carousel turning",
-      "video_label": "Showcase · 38 sec"
+      "video_label": "Showcase · 38 sec",
+      "poster": "/img/builds/rolife-classic-carousel-amc01-poster.webp"
     }
   ],
   "talks": [

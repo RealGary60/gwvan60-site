@@ -84,10 +84,22 @@ p { margin: 0 0 1em; }
 
 /* hero */
 .hero { padding: 56px 0 40px; }
-.hero-row { display: grid; grid-template-columns: minmax(200px, 340px) 1fr; gap: 48px; align-items: center; }
+.hero-row { display: grid; grid-template-columns: minmax(150px, 250px) minmax(0, 1fr) minmax(190px, 260px);
+  gap: 36px; align-items: center; }
 .hero-logo { width: 100%; height: auto; filter: drop-shadow(0 12px 40px rgba(0,0,0,.6)); }
+/* build #1 holds the top right of the hero permanently */
+.hero-feature { margin: 0; align-self: start; }
+.hero-feature .kicker { margin: 0 0 10px; font-size: .72rem; letter-spacing: .22em; text-align: center; }
+.hero-feature .player.vertical { width: 100%; }
+.hero-feature figcaption { margin-top: 10px; text-align: center; font-size: .85rem; line-height: 1.5; color: var(--muted); }
+.hero-feature figcaption a { font-weight: 600; }
+@media (max-width: 1080px) {
+  .hero-row { grid-template-columns: minmax(130px, 190px) minmax(0, 1fr); }
+  .hero-feature { grid-column: 1 / -1; max-width: 300px; margin: 0 auto; }
+}
 @media (max-width: 760px) {
   .hero-row { grid-template-columns: 1fr; text-align: center; gap: 24px; }
+  .hero-feature { grid-column: auto; }
   .hero-logo { max-width: 240px; margin: 0 auto; }
   .hero .ctas { justify-content: center; }
 }

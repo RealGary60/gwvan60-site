@@ -196,6 +196,11 @@ def local_player(src, vertical, label, poster=None):
             f'<a href="{e(src)}">Download the video</a></video></div>')
 
 
+def poster_of(b):
+    """A player's still: the upright frame when there is one, else the card photo."""
+    return b.get("poster") or b.get("image")
+
+
 def builder_line(b):
     if b["builder"] == "gary":
         return "I built this one"
@@ -297,6 +302,27 @@ def title_block(kicker, title, sub=None):
 
 
 # ---------------------------------------------------------------- pages -----
+# build #1, the kit that started everything: it holds the hero spot permanently
+FEATURED = "rolife-classic-carousel-amc01"
+
+
+def hero_feature(builds):
+    """The permanent showcase in the top right of the hero."""
+    b = next((x for x in builds if x["slug"] == FEATURED), None)
+    src = b and (b.get("local_video") or b.get("short"))
+    if not src:
+        return ""
+    name = title_of(b)
+    vid = (local_player(src, True, name, poster=poster_of(b)) if b.get("local_video")
+           else player(src, True, name))
+    return f"""
+    <figure class="hero-feature">
+      <p class="kicker">&#10022; Build #1 &#10022;</p>
+      {vid}
+      <figcaption><a href="/builds/{e(b["slug"])}/">{e(name)} &rarr;</a><br>Where it all started</figcaption>
+    </figure>"""
+
+
 def build_home(builds, community, upcoming=None):
     latest = "".join(card(b) for b in [x for x in builds if x["short"] or x["full"]][:4])
     n_reviews = sum(1 for b in builds if b.get("_review"))
@@ -324,7 +350,7 @@ def build_home(builds, community, upcoming=None):
       <p class="rule-sub">3D Puzzles &middot; Miniature Models</p>
       <p class="lede">I'm Gary, and I'm endlessly curious. That's how a wooden bulldozer, a miniature pub, and a tiny metal sea turtle all ended up on my workbench. I film my builds and write about what worked, what broke, and what needed wax.</p>
       <p class="ctas"><a class="btn" href="/reviews/">Browse kit reviews</a><a class="btn" href="/builds/">Watch build videos</a></p>
-    </div>
+    </div>{hero_feature(builds)}
   </div>
 </section>
 
@@ -411,7 +437,7 @@ def build_kit(b, builds):
     full_section = ""
     if local:
         main_player = (f'<figure{"" if local_vert else " class=\"wide-fig\""}>'
-                       f'{local_player(local, local_vert, f"{name}: {full_label}", poster=b.get("image"))}'
+                       f'{local_player(local, local_vert, f"{name}: {full_label}", poster=poster_of(b))}'
                        f'<figcaption>{e(full_label)}</figcaption></figure>')
         layout = "" if local_vert else " wide-main"
     elif b["short"]:
