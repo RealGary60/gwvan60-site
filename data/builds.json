@@ -13,6 +13,33 @@
   ],
   "builds": [
     {
+      "slug": "rokr-parachute-tower-ea01",
+      "brand": "ROKR",
+      "kit": "Parachute Tower",
+      "model": "EA01",
+      "date": "2026-12-04",
+      "tags": [
+        "carnival",
+        "music box",
+        "lights"
+      ],
+      "short": null,
+      "full": null,
+      "tiktok": null,
+      "instagram": null,
+      "reddit": null,
+      "image": "/img/builds/rokr-parachute-tower-ea01.webp",
+      "poster": "/img/builds/rokr-parachute-tower-ea01-poster.webp",
+      "builder": "gary",
+      "review_type": null,
+      "build_no": 96,
+      "robotime": true,
+      "local_video": "/video/rokr-parachute-tower-ea01.mp4",
+      "local_vertical": true,
+      "full_title": "The ride, start to finish",
+      "video_label": "Showcase · 50 sec"
+    },
+    {
       "slug": "arkitec-shrek-miniscape",
       "brand": "Arkitec",
       "kit": "Shrek Miniscape",
