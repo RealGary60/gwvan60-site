@@ -31,7 +31,7 @@
       "image": "/img/builds/rokr-parachute-tower-ea01.webp",
       "poster": "/img/builds/rokr-parachute-tower-ea01-poster.webp",
       "builder": "gary",
-      "review_type": null,
+      "review_type": "full",
       "build_no": 96,
       "robotime": true,
       "local_video": "/video/rokr-parachute-tower-ea01.mp4",
