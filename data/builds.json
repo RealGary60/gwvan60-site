@@ -13,6 +13,29 @@
   ],
   "builds": [
     {
+      "slug": "rolife-reindeer-express-ds059",
+      "brand": "Rolife",
+      "kit": "Reindeer Express",
+      "model": "DS059",
+      "date": "2026-12-05",
+      "tags": [
+        "christmas",
+        "vehicle",
+        "miniature"
+      ],
+      "short": "TATJRfUF8-o",
+      "full": "oiTLh0Ddm1k",
+      "full_title": "Full build",
+      "tiktok": "7715971535911013646",
+      "instagram": "Dglatpdg0Bo",
+      "reddit": null,
+      "image": "/img/builds/rolife-reindeer-express-ds059.webp",
+      "builder": "gary",
+      "review_type": "full",
+      "build_no": 97,
+      "robotime": true
+    },
+    {
       "slug": "rokr-parachute-tower-ea01",
       "brand": "ROKR",
       "kit": "Parachute Tower",
