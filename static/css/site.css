@@ -306,6 +306,12 @@ details.system[open] summary::after { content: "\2212"; }
 .guide-link h2 { margin: .2em 0 .4em; }
 .guide-link p:last-of-type { margin-bottom: 0; }
 
+/* brand discount code, above the grid on the Builds page */
+.offer { background: var(--panel); border: 1px solid var(--gold-soft); border-radius: var(--radius);
+         padding: 20px 24px; margin: 0 auto 28px; max-width: 620px; text-align: center; }
+.offer h2 { margin: .2em 0 .4em; overflow-wrap: anywhere; }
+.offer .ctas { justify-content: center; margin-bottom: 0; }
+
 /* a kit's own story, where a review would otherwise sit */
 .story { border-top: 1px solid rgba(201,162,77,.22); padding-top: 34px; }
 .story-inner { max-width: 62ch; margin: 0 auto; }

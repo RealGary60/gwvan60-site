@@ -2094,6 +2094,13 @@
       "poster": "/img/builds/rolife-classic-carousel-amc01-poster.webp"
     }
   ],
+  "offers": {
+    "MoyuStore": {
+      "off": "14%",
+      "code": "GARYVANOPDORP",
+      "url": "https://www.moyustore.com/GaryVanOpdorp"
+    }
+  },
   "talks": [
     {
       "title": "Rolife 9th Anniversary",

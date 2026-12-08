@@ -45,6 +45,8 @@ function wireFilter({ chips, search, items, groups, empty }) {
   chips.forEach(c => c.addEventListener('click', () => {
     chips.forEach(x => x.setAttribute('aria-pressed', String(x === c)));
     brand = c.dataset.filter;
+    // a brand's discount code shows only while that brand is picked
+    document.querySelectorAll('.offer').forEach(o => { o.hidden = o.dataset.offer !== brand; });
     apply();
   }));
   if (search) search.addEventListener('input', () => { q = search.value.trim().toLowerCase(); apply(); });

@@ -395,6 +395,20 @@ def chip(x, pressed=False):
 PREFERRED_EXTRA = ["MoyuStore"]
 
 
+# my discount codes and referral links, by brand (from "offers" in builds.json)
+OFFERS = {}
+
+
+def offer_box(brand):
+    """Starts hidden; site.js shows it when that brand's chip is picked on the Builds page."""
+    o = OFFERS[brand]
+    return (f'<aside class="offer" data-offer="{e(brand)}" hidden>'
+            f'<p class="kicker">My {e(brand)} discount</p>'
+            f'<h2>{e(o["off"])} off with code {e(o["code"])}</h2>'
+            f'<p>I get a commission or credit when you buy with my code or through my link.</p>'
+            f'<p class="ctas"><a class="btn" href="{e(o["url"])}" rel="sponsored noopener">Shop {e(brand)}</a></p></aside>')
+
+
 def build_index(builds):
     counts = {}
     for b in builds:
@@ -419,6 +433,7 @@ def build_index(builds):
     {chips}
     <p class="no-hits" hidden>No builds match that. Try another name or model number.</p>
   </div>
+  {"".join(offer_box(x) for x in OFFERS)}
   <div class="grid" id="build-grid">{"".join(card(b) for b in builds)}</div>
 </div>"""
     page("/builds/", "Builds", "Every GWVan60 build: ROKR, Rolife and other wooden kits, with short videos, full builds and reviews.", body, active="Builds")
@@ -797,6 +812,7 @@ def main():
     counts = (len(mine), sum(1 for b in mine if b.get("robotime")))
     community = data["community"]
     upcoming = data.get("upcoming", [])
+    OFFERS.update(data.get("offers", {}))
 
     THUMBS.mkdir(parents=True, exist_ok=True)
     for b in builds:
