@@ -9,9 +9,55 @@
     "verdict: one short sentence shown beside the overall score on the kit page. full_minutes: runtime of the full build, shown as 'Full build . 34 min'.",
     "guides: short troubleshooting write-ups. Body lives in data/guides/<slug>.md. 'kit' is the build slug it is linked from.",
     "build_no: position in Gary's own completed-builds tracker (1 = Classic Carousel). Undated builds are listed newest-built first, by this number.",
-    "note: one or two sentences of build-log context, shown under the title on kits that have no full review."
+    "note: one or two sentences of build-log context, shown under the title on kits that have no full review.",
+    "series: a build told over several widescreen videos, oldest first: a list of {title, id}. Shown on the kit page as 'The build, start to finish'."
   ],
   "builds": [
+    {
+      "slug": "rokr-fortune-quest-egm01",
+      "brand": "ROKR",
+      "kit": "Fortune Quest",
+      "model": "EGM01",
+      "date": "2026-12-13",
+      "tags": [
+        "board game",
+        "lights",
+        "painted"
+      ],
+      "short": "-8ivIaUIASE",
+      "full": null,
+      "full_title": null,
+      "tiktok": null,
+      "instagram": "Dg56aLYAfit",
+      "reddit": null,
+      "image": "/img/builds/rokr-fortune-quest-egm01.webp",
+      "builder": "gary",
+      "review_type": "full",
+      "build_no": 98,
+      "robotime": true,
+      "series": [
+        {
+          "title": "Unboxing",
+          "id": "B-YYtttY_oE"
+        },
+        {
+          "title": "Step 1: The Little Landmarks",
+          "id": "2n6KVRXIJbA"
+        },
+        {
+          "title": "Thru Step 6",
+          "id": "KR-XGd-IyQA"
+        },
+        {
+          "title": "Thru to the Spinning Wheel",
+          "id": "3Bvz6V1fDLM"
+        },
+        {
+          "title": "Thru to Completion of the Board",
+          "id": "l-7PR2YB3rQ"
+        }
+      ]
+    },
     {
       "slug": "rolife-reindeer-express-ds059",
       "brand": "Rolife",

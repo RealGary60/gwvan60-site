@@ -148,6 +148,11 @@ p { margin: 0 0 1em; }
 .wide-main .players { display: block; }
 .full-build { max-width: 900px; margin: 48px auto 0; text-align: center; }
 .full-build h2 { margin-top: 0; }
+.series { max-width: 1000px; margin: 48px auto 0; text-align: center; }
+.series h2 { margin-top: 0; }
+.series-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
+.series-grid figure { margin: 0; }
+.series-grid figcaption { color: var(--muted); font-size: .9rem; margin-top: 8px; }
 @media (max-width: 900px) { .kit-row, .kit-row.wide-main { grid-template-columns: minmax(0, 1fr); } }
 .player { position: relative; background: #000; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--gold-soft); box-shadow: 0 10px 30px rgba(0,0,0,.5); }
 .player.vertical { width: min(340px, 82vw); aspect-ratio: 9 / 16; }

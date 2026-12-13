@@ -119,10 +119,10 @@ def parse_md(p):
     text = re.sub(r"<!--.*?-->", "", p.read_text(encoding="utf-8"), flags=re.S).strip()
     intro, sections = [], []
     for para in (x.strip() for x in re.split(r"\n\s*\n", text) if x.strip()):
-        scored = re.fullmatch(r"\*\*(.+?):\s*([\d.]+)\s*/\s*5\*\*", para)
+        scored = re.fullmatch(r"\*\*(.+?):\s*([\d.]+)\s*/\s*(\d+)\*\*", para)
         heading = re.fullmatch(r"\*\*([^*]+?)\*\*", para)
         if scored:
-            sections.append({"name": scored.group(1), "score": float(scored.group(2)), "paras": []})
+            sections.append({"name": scored.group(1), "score": float(scored.group(2)), "of": int(scored.group(3)), "paras": []})
         elif heading:
             sections.append({"name": heading.group(1), "score": None, "paras": []})
         elif sections:
@@ -141,13 +141,13 @@ def md_inline(p):
     return re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", e(p))
 
 
-def pips(score):
-    whole = int(min(score, 5))
-    half = score < 5 and score - int(score) >= .5
+def pips(score, of=5):
+    whole = int(min(score, of))
+    half = score < of and score - int(score) >= .5
     out = '<i class="pip on"></i>' * whole + ('<i class="pip half"></i>' if half else "")
-    out += '<i class="pip"></i>' * (5 - whole - (1 if half else 0))
-    if score > 5:
-        out += f'<span class="bonus">+{num(score - 5)}</span>'
+    out += '<i class="pip"></i>' * (of - whole - (1 if half else 0))
+    if score > of:
+        out += f'<span class="bonus">+{num(score - of)}</span>'
     return f'<span class="pips" aria-hidden="true">{out}</span>'
 
 
@@ -162,11 +162,11 @@ def render_review(b, rv):
                      f'{verdict}</div>')
     scored = [s for s in rv["sections"] if s["score"] is not None and not s["name"].lower().startswith("overall")]
     if scored:
-        rows = "".join(f'<li><span class="sc-name">{e(s["name"])}</span>{pips(s["score"])}<b>{num(s["score"])}/5</b></li>' for s in scored)
+        rows = "".join(f'<li><span class="sc-name">{e(s["name"])}</span>{pips(s["score"], s["of"])}<b>{num(s["score"])}/{s["of"]}</b></li>' for s in scored)
         parts.append(f'<ul class="scorecard" aria-label="Scores by category">{rows}</ul>')
     parts += [f"<p>{md_inline(p)}</p>" for p in rv["intro"]]
     for s in rv["sections"]:
-        tag = f' <span class="score-tag">{num(s["score"])}/5</span>' if s["score"] is not None else ""
+        tag = f' <span class="score-tag">{num(s["score"])}/{s["of"]}</span>' if s["score"] is not None else ""
         parts.append(f'<h3>{e(s["name"])}{tag}</h3>' + "".join(f"<p>{md_inline(p)}</p>" for p in s["paras"]))
     if archive:
         parts.append('<p class="note">From the review archive: this is a summary of an earlier review. The full original wording was not recovered.</p>')
@@ -466,6 +466,10 @@ def build_kit(b, builds):
         layout = ""
     else:
         main_player, layout = placeholder(b, cls="photo"), ""
+    if b.get("series"):      # a build told over several videos, oldest first
+        eps = "".join(f'<figure>{player(x["id"], False, f"{name}: " + x["title"])}<figcaption>{e(x["title"])}</figcaption></figure>'
+                      for x in b["series"])
+        full_section += f'<section class="series"><h2>The build, start to finish</h2><div class="series-grid">{eps}</div></section>'
     rv = b.get("_review")
     st = b.get("_story")
     # one line of build-log context, for kits with no full review or story of their own
@@ -820,6 +824,8 @@ def main():
             fetch_thumb(b["short"], True)
         if b["full"]:
             fetch_thumb(b["full"], bool(b.get("full_vertical")))
+        for x in b.get("series", []):
+            fetch_thumb(x["id"], False)
     talks = data.get("talks", [])
     for c in community + talks:
         fetch_thumb(c["youtube"], False)
