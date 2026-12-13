@@ -10,8 +10,31 @@
     "guides: short troubleshooting write-ups. Body lives in data/guides/<slug>.md. 'kit' is the build slug it is linked from.",
     "build_no: position in Gary's own completed-builds tracker (1 = Classic Carousel). Undated builds are listed newest-built first, by this number.",
     "note: one or two sentences of build-log context, shown under the title on kits that have no full review.",
-    "series: a build told over several widescreen videos, oldest first: a list of {title, id}. Shown on the kit page as 'The build, start to finish'."
+    "series: a build told over several widescreen videos, oldest first: a list of {title, id}. Shown on the kit page as 'The build, start to finish'.",
+    "milestone: the video in the top left of the home page, with Gary's own words (story) shown right under it. Set it to null to take both down."
   ],
+  "milestone": {
+    "kicker": "50 Builds",
+    "short": "IL1CY7gZ4h0",
+    "title": "50 Builds in the Robotime Family",
+    "caption": "ROKR, Rolife, Robotime and Rowood",
+    "heading": "Fifty builds in the Robotime family",
+    "story": [
+      "I just finished Fortune Quest, my 50th Robotime family build, and put all 50 together in this video. I build kits from a lot of different brands, but I keep coming back to Robotime because the quality is consistent. I can usually count on the parts fitting the way they should and the instructions getting me where I need to go.",
+      "That doesn’t mean every kit is easy, and I wouldn’t want it to be. I like a build that makes me work a little, gives me room to do some painting, and lets me see a pile of gears turn into something that actually moves.",
+      "As much as I enjoy seeing the finished models lined up, the fun for me is still in putting them together. Fifty builds in, that hasn’t gotten old."
+    ],
+    "links": [
+      [
+        "Fortune Quest, number 50",
+        "/builds/rokr-fortune-quest-egm01/"
+      ],
+      [
+        "All my builds",
+        "/builds/"
+      ]
+    ]
+  },
   "builds": [
     {
       "slug": "rokr-fortune-quest-egm01",

@@ -316,14 +316,40 @@ def hero_feature(builds):
     vid = (local_player(src, True, name, poster=poster_of(b)) if b.get("local_video")
            else player(src, True, name))
     return f"""
-    <figure class="hero-feature">
+    <figure class="hero-feature hf-first">
       <p class="kicker">&#10022; Build #1 &#10022;</p>
       {vid}
       <figcaption><a href="/builds/{e(b["slug"])}/">{e(name)} &rarr;</a><br>Where it all started</figcaption>
     </figure>"""
 
 
-def build_home(builds, community, upcoming=None):
+def milestone_feature(m):
+    """Top left of the hero: the latest milestone video ("milestone" in builds.json)."""
+    if not m:
+        return ""
+    return f"""<figure class="hero-feature hf-milestone">
+      <p class="kicker">&#10022; {e(m["kicker"])} &#10022;</p>
+      {player(m["short"], True, m["title"])}
+      <figcaption><a href="#milestone">{e(m["title"])} &rarr;</a><br>{e(m["caption"])}</figcaption>
+    </figure>
+    """
+
+
+def milestone_story(m):
+    """Gary's own words about the milestone, right under the hero."""
+    if not m:
+        return ""
+    paras = "".join(f"<p>{md_inline(p)}</p>" for p in m["story"])
+    links = "".join(f'<a class="link" href="{e(u)}" rel="noopener">{e(n)} &rarr;</a>' for n, u in m["links"])
+    return f"""
+<section class="wrap section milestone" id="milestone">
+  <h2>{e(m["heading"])}</h2>
+  {paras}
+  <p class="ctas">{links}</p>
+</section>"""
+
+
+def build_home(builds, community, upcoming=None, milestone=None):
     latest = "".join(card(b) for b in [x for x in builds if x["short"] or x["full"]][:4])
     n_reviews = sum(1 for b in builds if b.get("_review"))
     ev = community[0]
@@ -343,8 +369,8 @@ def build_home(builds, community, upcoming=None):
     body = f"""
 <section class="hero">
   <div class="wrap hero-row">
-    <img class="hero-logo" src="/img/logo-512.webp" alt="GWVan60 logo: Gary and his boxer at the workbench with a wooden steam locomotive" width="320" height="320">
-    <div class="hero-text">
+    {milestone_feature(milestone)}<div class="hero-text">
+      <img class="hero-logo" src="/img/logo-512.webp" alt="GWVan60 logo: Gary and his boxer at the workbench with a wooden steam locomotive" width="320" height="320">
       <p class="kicker">&#10022; Gary VanOpdorp &#10022;</p>
       <h1>GWVan60</h1>
       <p class="rule-sub">3D Puzzles &middot; Miniature Models</p>
@@ -352,7 +378,7 @@ def build_home(builds, community, upcoming=None):
       <p class="ctas"><a class="btn" href="/reviews/">Browse kit reviews</a><a class="btn" href="/builds/">Watch build videos</a></p>
     </div>{hero_feature(builds)}
   </div>
-</section>
+</section>{milestone_story(milestone)}
 
 <section class="wrap section">
   <div class="section-head"><h2>Latest builds</h2><a href="/builds/">All {len(builds)} builds &rarr;</a></div>
@@ -827,6 +853,8 @@ def main():
         for x in b.get("series", []):
             fetch_thumb(x["id"], False)
     talks = data.get("talks", [])
+    if data.get("milestone"):
+        fetch_thumb(data["milestone"]["short"], True)
     for c in community + talks:
         fetch_thumb(c["youtube"], False)
 
@@ -837,7 +865,7 @@ def main():
     shutil.copytree(STATIC, DIST, dirs_exist_ok=True)
 
     paths = []
-    build_home(builds, community, upcoming); paths.append("/")
+    build_home(builds, community, upcoming, data.get("milestone")); paths.append("/")
     build_index(builds); paths.append("/builds/")
     for b in builds:
         build_kit(b, builds); paths.append(f"/builds/{b['slug']}/")
