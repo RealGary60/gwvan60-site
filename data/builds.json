@@ -55,7 +55,7 @@
       "reddit": null,
       "image": "/img/builds/ugears-nativity-scene.webp",
       "builder": "gary",
-      "review_type": null,
+      "review_type": "full",
       "build_no": 99,
       "robotime": false
     },
