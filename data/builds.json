@@ -37,6 +37,29 @@
   },
   "builds": [
     {
+      "slug": "ugears-nativity-scene",
+      "brand": "UGears",
+      "kit": "Nativity Scene",
+      "model": null,
+      "date": "2026-12-14",
+      "tags": [
+        "christmas",
+        "mechanical"
+      ],
+      "short": "S9z08V_ehXM",
+      "full": "zW0_P4e3kYA",
+      "full_title": "Full build",
+      "full_vertical": true,
+      "tiktok": null,
+      "instagram": "Dg8K-E_AriT",
+      "reddit": null,
+      "image": "/img/builds/ugears-nativity-scene.webp",
+      "builder": "gary",
+      "review_type": null,
+      "build_no": 99,
+      "robotime": false
+    },
+    {
       "slug": "rokr-fortune-quest-egm01",
       "brand": "ROKR",
       "kit": "Fortune Quest",
