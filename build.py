@@ -29,7 +29,7 @@ SOCIAL = [
     ("Reddit", "https://www.reddit.com/r/rokrpuzzles/", "r/ROKRPuzzles"),
 ]
 NAV = [("Builds", "/builds/"), ("Reviews", "/reviews/"),
-       ("Active Meditation", "/active-meditation/"), ("Community", "/community/"), ("About", "/about/")]
+       ("Active Meditation", "/active-meditation/"), ("Community", "/community/"), ("Giveaways", "/giveaways/"), ("About", "/about/")]
 WHITEPAPER = "/papers/active-meditation-through-model-building.pdf"
 # Where clubs and kit makers can reach me. No email address on the public site.
 CONTACT = [("YouTube", "https://www.youtube.com/@GWVan60", "@GWVan60"),
@@ -751,6 +751,55 @@ def build_community(community, talks, upcoming=None):
     page("/community/", "Community", "GWVan60 in the community: speaking at Rolife's 9th anniversary, Reddit moderation, Florida Elks Children's Therapy Services, and lodge build events.", body, active="Community")
 
 
+def deadline_iso(label, updated):
+    """'Ends Dec 18, 10:59 AM ET' -> '2026-12-18T10:59:00-05:00'. No time given means end of that day."""
+    m = re.search(r"\b([A-Z][a-z]{2})[a-z]* (\d{1,2})\b(?:, (\d{1,2}):(\d\d) ([AP])M)?", label)
+    months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+    if not m or m[1] not in months:
+        return None
+    month, day = months.index(m[1]) + 1, int(m[2])
+    year = updated[0] + (1 if month < updated[1] else 0)
+    if m[3]:
+        hour, minute = int(m[3]) % 12 + (12 if m[5] == "P" else 0), int(m[4])
+    else:
+        hour, minute = (12, 0) if "morning" in label else (23, 59)
+    offset = (8 if re.search(r"\bPT\b", label) else 5) - (1 if 4 <= month <= 10 else 0)
+    return f"{year}-{month:02d}-{day:02d}T{hour:02d}:{minute:02d}:00-{offset:02d}:00"
+
+
+def build_giveaways():
+    """data/giveaways.html is my own page section, kept as written: drop in a newer copy to update.
+    Its <style> is dropped (site.css dresses the kg- classes) and finished giveaways hide themselves."""
+    src = ROOT / "data" / "giveaways.html"
+    if not src.exists():
+        return False
+    frag = re.sub(r"<style>.*?</style>|<!--.*?-->", "", src.read_text(encoding="utf-8"), flags=re.S).strip()
+    h2 = re.search(r"<h2>(.*?)</h2>", frag, flags=re.S)
+    title = html.unescape(h2[1]) if h2 else "Kit Giveaways"
+    frag = frag.replace(h2[0], "", 1) if h2 else frag
+    m = re.search(r"Last updated (\w+) \d{1,2}, (\d{4})", frag)
+    updated = ((int(m[2]), "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split().index(m[1][:3]) + 1)
+               if m else (date.today().year, date.today().month))
+
+    cards = frag.split('<div class="kg-card">')
+    for i in range(1, len(cards)):
+        tag = re.search(r'kg-deadline">(.*?)</span>', cards[i])
+        ends = deadline_iso(tag[1], updated) if tag else None
+        cards[i] = (f'<div class="kg-card" data-ends="{ends}">' if ends else '<div class="kg-card">') + cards[i]
+    frag = "".join(cards)
+
+    body = f"""
+<div class="wrap section">
+  {title_block("Giveaways", title)}
+  <aside class="invite"><p class="kicker">Come join me</p><h2>Join me on Craftime</h2>
+  <p>I post my builds on Craftime, Robotime's community site. Join with my invite, then try your luck below.</p>
+  <p class="ctas"><a class="btn" href="{CRAFTIME_INVITE}" rel="sponsored noopener">Join Craftime with my invite</a></p></aside>
+  {frag}
+</div>"""
+    page("/giveaways/", "Giveaways", "Wooden model kit and book nook giveaways open now, with deadlines, prizes and how to enter.", body, active="Giveaways")
+    return True
+
+
 def build_about(builds, counts):
     body = f"""
 <div class="wrap section narrow">
@@ -877,6 +926,8 @@ def main():
     build_meditation(); paths.append("/active-meditation/")
     build_community(community, talks, upcoming); paths.append("/community/")
     build_about(builds, counts); paths.append("/about/")
+    if build_giveaways():
+        paths.append("/giveaways/")
     build_404()
 
     (DIST / "CNAME").write_text(SITE_DOMAIN + "\n")

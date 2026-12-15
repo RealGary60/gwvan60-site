@@ -79,3 +79,13 @@ if (finder) {
     empty: finder.querySelector('.no-hits'),
   });
 }
+
+// Giveaways page: finished ones drop off by themselves, and so does a section with nothing left in it.
+document.querySelectorAll('.kg-card[data-ends]').forEach(c => { c.hidden = Date.now() > Date.parse(c.dataset.ends); });
+document.querySelectorAll('.kg-section').forEach(h => {
+  const cards = [];
+  for (let n = h.nextElementSibling; n && n.tagName !== 'H3'; n = n.nextElementSibling) {
+    if (n.classList.contains('kg-card')) cards.push(n);
+  }
+  if (cards.length && cards.every(c => c.hidden)) h.hidden = true;
+});

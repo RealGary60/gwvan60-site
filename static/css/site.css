@@ -324,6 +324,27 @@ details.system[open] summary::after { content: "\2212"; }
 .offer h2 { margin: .2em 0 .4em; overflow-wrap: anywhere; }
 .offer .ctas { justify-content: center; margin-bottom: 0; }
 
+/* giveaways page: the invite up top, then the kg- classes from data/giveaways.html */
+.invite { background: var(--panel); border: 1px solid var(--gold); border-radius: var(--radius);
+          padding: 20px 24px; margin: 0 auto 28px; max-width: 860px; text-align: center; }
+.invite h2 { margin: .2em 0 .4em; }
+.invite .ctas { justify-content: center; margin-bottom: 0; }
+.kg-wrap { max-width: 860px; margin: 0 auto; }
+.kg-updated { color: var(--muted); font-size: .92rem; }
+.kg-section { border-bottom: 1px solid var(--gold-deep); padding-bottom: .3em; }
+.kg-card { background: var(--panel); border: 1px solid var(--gold-soft); border-left: 3px solid var(--gold);
+           border-radius: var(--radius); padding: 18px 22px; margin: 0 0 16px; overflow-wrap: anywhere; }
+.kg-card h4 { margin: 0 0 .5em; font: 600 1.3rem/1.25 var(--serif); }
+.kg-card h4 a, .kg-link { text-decoration: none; }
+.kg-card h4 a:hover, .kg-link:hover { text-decoration: underline; }
+.kg-meta { display: flex; flex-wrap: wrap; gap: 6px; }
+.kg-tag { font-size: .8rem; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--gold-soft); color: var(--muted); }
+.kg-tag.kg-deadline { background: var(--gold); border-color: var(--gold); color: var(--ink); font-weight: 700; }
+.kg-card ul { padding-left: 1.2em; }
+.kg-link { display: inline-block; margin-top: .3em; font-weight: 600; }
+.kg-watch li { margin-bottom: .5em; }
+.kg-note { margin-top: 32px; padding: 16px 18px; border: 1px dashed var(--gold-deep); border-radius: var(--radius); color: var(--muted); font-size: .95rem; }
+
 /* a kit's own story, where a review would otherwise sit */
 .story { border-top: 1px solid rgba(201,162,77,.22); padding-top: 34px; }
 .story-inner { max-width: 62ch; margin: 0 auto; }
