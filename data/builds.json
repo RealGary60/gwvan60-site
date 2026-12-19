@@ -2184,6 +2184,28 @@
       "full_title": "The carousel turning",
       "video_label": "Showcase · 38 sec",
       "poster": "/img/builds/rolife-classic-carousel-amc01-poster.webp"
+    },
+    {
+      "slug": "minialley-lost-summer-lane",
+      "brand": "MiniAlley",
+      "kit": "Lost Summer Lane",
+      "model": null,
+      "date": null,
+      "tags": [
+        "book nook",
+        "lights",
+        "japan"
+      ],
+      "short": null,
+      "full": null,
+      "tiktok": null,
+      "instagram": null,
+      "reddit": null,
+      "image": "/img/builds/minialley-lost-summer-lane.webp",
+      "builder": "gary",
+      "review_type": "full",
+      "robotime": false,
+      "build_no": 100
     }
   ],
   "offers": {
