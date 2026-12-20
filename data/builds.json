@@ -42,6 +42,27 @@
   },
   "builds": [
     {
+      "slug": "veter-models-fidgets",
+      "brand": "Veter Models",
+      "kit": "Fidgets",
+      "model": null,
+      "date": "2026-12-20",
+      "tags": [
+        "mechanical",
+        "custom"
+      ],
+      "short": "HLthsCpmpFI",
+      "full": null,
+      "tiktok": null,
+      "instagram": "DhMEoH7A5m9",
+      "reddit": null,
+      "image": "/img/builds/veter-models-fidgets.webp",
+      "builder": "gary",
+      "review_type": "full",
+      "robotime": false,
+      "build_no": 101
+    },
+    {
       "slug": "ugears-nativity-scene",
       "brand": "UGears",
       "kit": "Nativity Scene",
