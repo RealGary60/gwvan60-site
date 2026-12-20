@@ -435,7 +435,20 @@ def offer_box(brand):
             f'<p class="ctas"><a class="btn" href="{e(o["url"])}" rel="sponsored noopener">Shop {e(brand)}</a></p></aside>')
 
 
-def build_index(builds):
+def builds_head(v, count):
+    """Builds page header with the older milestone video beside it ("builds_page_video" in builds.json)."""
+    head = title_block("The workbench", "Builds", f"{count} kits and counting")
+    if not v:
+        return head
+    fig = f"""<figure class="hero-feature hf-milestone">
+      <p class="kicker">&#10022; {e(v["kicker"])} &#10022;</p>
+      {player(v["short"], True, v["title"])}
+      <figcaption><strong>{e(v["title"])}</strong><br>{e(v["caption"])}</figcaption>
+    </figure>"""
+    return f'<div class="builds-head">{fig}<div class="builds-head-title">{head}</div><div class="builds-head-gap" aria-hidden="true"></div></div>'
+
+
+def build_index(builds, head_video=None):
     counts = {}
     for b in builds:
         counts[b["brand"] or "Other"] = counts.get(b["brand"] or "Other", 0) + 1
@@ -450,7 +463,7 @@ def build_index(builds):
              f'{"".join(chip(x) for x in rest)}</div>')
     body = f"""
 <div class="wrap section">
-  {title_block("The workbench", "Builds", f"{len(builds)} kits and counting")}
+  {builds_head(head_video, len(builds))}
   <div class="finder">
     <label class="search" for="build-search">
       <span class="vh">Search builds by kit name or model number</span>
@@ -904,6 +917,8 @@ def main():
     talks = data.get("talks", [])
     if data.get("milestone"):
         fetch_thumb(data["milestone"]["short"], True)
+    if data.get("builds_page_video"):
+        fetch_thumb(data["builds_page_video"]["short"], True)
     for c in community + talks:
         fetch_thumb(c["youtube"], False)
 
@@ -915,7 +930,7 @@ def main():
 
     paths = []
     build_home(builds, community, upcoming, data.get("milestone")); paths.append("/")
-    build_index(builds); paths.append("/builds/")
+    build_index(builds, data.get("builds_page_video")); paths.append("/builds/")
     for b in builds:
         build_kit(b, builds); paths.append(f"/builds/{b['slug']}/")
         for old in b.get("aliases", []):      # old addresses forward to the current page

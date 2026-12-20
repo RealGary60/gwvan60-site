@@ -106,6 +106,15 @@ p { margin: 0 0 1em; }
   .hero-feature .kicker { letter-spacing: .12em; }
   .hero-feature figcaption { font-size: .8rem; }
 }
+/* builds page: milestone video beside the heading */
+.builds-head { display: grid; grid-template-columns: minmax(170px, 230px) minmax(0, 1fr) minmax(170px, 230px);
+  gap: 32px; align-items: center; margin-bottom: 8px; }
+.builds-head .title-block { margin-bottom: 0; }
+@media (max-width: 760px) {
+  .builds-head { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 20px; }
+  .builds-head .hero-feature { order: 2; width: min(240px, 70%); }
+  .builds-head-gap { display: none; }
+}
 .milestone { max-width: 820px; padding-top: 12px; text-align: center; scroll-margin-top: 80px; }
 .milestone p { text-align: left; }
 .milestone .ctas { justify-content: center; gap: 24px; }
