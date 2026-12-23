@@ -2272,7 +2272,15 @@
       "date": "2027-02-07",
       "time": "2:00-5:00 PM",
       "image": "/img/builds/spring-model-build-2027.webp",
-      "blurb": "First build? We'll help you get started! $20 per person, prepaid registration, kit included: pick the Rowood Gardener’s Watering Can, Rolife Blossom Cart or ROKR Ocean Fisher. Register on Craftime, then email me at me@realgary.com with your name and first and second kit choices. I'll confirm availability and provide payment instructions. The $20 registration fee is collected separately from Craftime, and your kit is reserved once payment is received. Quantities of each design are limited. If you have already registered and paid through me or the Elks Lodge, no additional payment is required. Kit raffle at the build, and you can bid on finished models in the silent auction during the week leading up to the event. Proceeds benefit Florida Elks Children's Therapy Services.",
+      "flyer": "/img/builds/spring-model-build-2027-flyer.jpg",
+      "blurb": "First build? We'll help you get started! $20 per person, kit included. Proceeds benefit Florida Elks Children's Therapy Services.",
+      "points": [
+        "Pick your kit: Rowood Gardener’s Watering Can, Rolife Blossom Cart or ROKR Ocean Fisher. Quantities are limited, so choose early.",
+        "Register on Craftime, then email me at me@realgary.com with your name and your first and second kit choices.",
+        "I'll confirm availability and send payment instructions. The $20 is collected separately from Craftime, and your kit is reserved once payment is received.",
+        "Already registered and paid through me or the Elks Lodge? No additional payment is needed.",
+        "Kit raffle at the build, plus a silent auction on finished models during the week before."
+      ],
       "links": [
         [
           "Register on Craftime",

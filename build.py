@@ -707,11 +707,15 @@ def event_block(u):
     <h3>{e(u["title"])}</h3>
     <p class="card-sub">{event_meta(u)}</p>
     <p>{e(u["blurb"])}</p>
+    {('<ul class="event-points">' + "".join(f"<li>{e(x)}</li>" for x in u["points"]) + "</ul>") if u.get("points") else ""}
     {f'<p class="pills">{links_html}</p>' if links_html else ""}"""
     if u.get("image"):
+        img = f'<img class="event-img" src="{e(u["image"])}" alt="{e(u["title"])}" width="320" height="400" loading="lazy">'
+        if u.get("flyer"):
+            img = f'<a href="{e(u["flyer"])}">{img}</a>'
         return f"""
   <article class="event event-row">
-    <img class="event-img" src="{e(u['image'])}" alt="" width="320" height="400" loading="lazy">
+    {img}
     <div>{text}</div>
   </article>"""
     return f"""
