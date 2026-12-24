@@ -42,6 +42,27 @@
   },
   "builds": [
     {
+      "slug": "arkitec-las-vegas-ak8002",
+      "brand": "Arkitec",
+      "kit": "Las Vegas",
+      "model": "AK8002",
+      "date": "2026-12-23",
+      "tags": [
+        "lights",
+        "miniature"
+      ],
+      "short": null,
+      "full": "EfGtWXYVCJk",
+      "tiktok": "7722679583576706317",
+      "instagram": "DhUCUaQASRL",
+      "reddit": null,
+      "image": "/img/builds/arkitec-las-vegas-ak8002.webp",
+      "builder": "gary",
+      "review_type": "full",
+      "robotime": false,
+      "build_no": 102
+    },
+    {
       "slug": "veter-models-fidgets",
       "brand": "Veter Models",
       "kit": "Fidgets",
