@@ -545,7 +545,7 @@ def build_kit(b, builds):
     if st:
         paras = "".join(f"<p>{md_inline(x)}</p>" for x in st)
         story_html = (f'<section class="section story" id="story"><div class="story-inner">'
-                      f'<p class="kicker">The story</p><h2>How it started</h2>{paras}</div></section>')
+                      f'<p class="kicker">The story</p><h2>{e(b.get("story_heading") or "How it started")}</h2>{paras}</div></section>')
     guides_html = "".join(
         f'<aside class="guide-link"><p class="kicker">Troubleshooting</p><h2>{e(g["title"])}</h2>'
         f'<p>{e(g["blurb"])}</p><p class="ctas"><a class="btn" href="/guides/{g["slug"]}/">Read the guide</a></p></aside>'

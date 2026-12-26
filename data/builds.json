@@ -12,7 +12,8 @@
     "note: one or two sentences of build-log context, shown under the title on kits that have no full review.",
     "series: a build told over several widescreen videos, oldest first: a list of {title, id}. Shown on the kit page as 'The build, start to finish'.",
     "milestone: the video in the top left of the home page, with Gary's own words (story) shown right under it. Set it to null to take both down.",
-    "builds_page_video: an older milestone video shown beside the heading on the Builds page, no story text. Set it to null to take it down."
+    "builds_page_video: an older milestone video shown beside the heading on the Builds page, no story text. Set it to null to take it down.",
+    "story_heading: optional heading over a kit's data/stories text (default 'How it started')."
   ],
   "milestone": {
     "kicker": "100 Builds",
@@ -41,6 +42,69 @@
     "caption": "ROKR, Rolife, Robotime and Rowood"
   },
   "builds": [
+    {
+      "slug": "rowood-sunflower-tw011",
+      "brand": "Rowood",
+      "kit": "Sunflower",
+      "model": "TW011",
+      "date": "2026-12-25",
+      "tags": [
+        "miniature"
+      ],
+      "short": "a3f4K_bvaBE",
+      "full": null,
+      "tiktok": null,
+      "instagram": "DhZHLGKgvWf",
+      "reddit": null,
+      "image": "/img/builds/rowood-sunflower-tw011.webp",
+      "builder": "gary",
+      "review_type": null,
+      "robotime": true,
+      "build_no": 103,
+      "story_heading": "Three flowers for the charity auction"
+    },
+    {
+      "slug": "rowood-purple-moth-orchid-tw091",
+      "brand": "Rowood",
+      "kit": "Purple Moth Orchid",
+      "model": "TW091",
+      "date": "2026-12-25",
+      "tags": [
+        "miniature"
+      ],
+      "short": "a3f4K_bvaBE",
+      "full": null,
+      "tiktok": null,
+      "instagram": "DhZHLGKgvWf",
+      "reddit": null,
+      "image": "/img/builds/rowood-purple-moth-orchid-tw091.webp",
+      "builder": "gary",
+      "review_type": null,
+      "robotime": true,
+      "build_no": 104,
+      "story_heading": "Three flowers for the charity auction"
+    },
+    {
+      "slug": "rowood-chamomile-tw061",
+      "brand": "Rowood",
+      "kit": "Chamomile",
+      "model": "TW061",
+      "date": "2026-12-25",
+      "tags": [
+        "miniature"
+      ],
+      "short": "a3f4K_bvaBE",
+      "full": null,
+      "tiktok": null,
+      "instagram": "DhZHLGKgvWf",
+      "reddit": null,
+      "image": "/img/builds/rowood-chamomile-tw061.webp",
+      "builder": "gary",
+      "review_type": null,
+      "robotime": true,
+      "build_no": 105,
+      "story_heading": "Three flowers for the charity auction"
+    },
     {
       "slug": "arkitec-las-vegas-ak8002",
       "brand": "Arkitec",
