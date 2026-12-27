@@ -43,6 +43,28 @@
   },
   "builds": [
     {
+      "slug": "rolife-holiday-cafe-tgb15",
+      "brand": "Rolife",
+      "kit": "Holiday Café",
+      "model": "TGB15",
+      "date": "2026-12-27",
+      "tags": [
+        "book nook",
+        "lights",
+        "custom"
+      ],
+      "short": "Vt97W1HJFBw",
+      "full": null,
+      "tiktok": null,
+      "instagram": "Dhd-XLfgIZk",
+      "reddit": null,
+      "image": "/img/builds/rolife-holiday-cafe-tgb15.webp",
+      "builder": "gary",
+      "review_type": "full",
+      "robotime": true,
+      "build_no": 106
+    },
+    {
       "slug": "rowood-sunflower-tw011",
       "brand": "Rowood",
       "kit": "Sunflower",
