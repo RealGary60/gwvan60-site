@@ -43,6 +43,26 @@
   },
   "builds": [
     {
+      "slug": "rowood-wooden-blooming-book-tw04h",
+      "brand": "Rowood",
+      "kit": "Wooden Blooming Book",
+      "model": "TW04H",
+      "date": "2026-12-31",
+      "tags": [
+        "miniature"
+      ],
+      "short": "LX-WZ3U8BBY",
+      "full": null,
+      "tiktok": "7725563013536730382",
+      "instagram": "DhoDrTugql5",
+      "reddit": null,
+      "image": "/img/builds/rowood-wooden-blooming-book-tw04h.webp",
+      "builder": "gary",
+      "review_type": "full",
+      "robotime": true,
+      "build_no": 107
+    },
+    {
       "slug": "rolife-holiday-cafe-tgb15",
       "brand": "Rolife",
       "kit": "Holiday Café",
